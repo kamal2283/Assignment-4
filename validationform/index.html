@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Validation Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <h1>College Simple Form</h1>
+      <p class="note">Please fill all details.</p>
+
+      <form id="basicForm" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" />
+        <small class="error" id="nameError"></small>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" />
+        <small class="error" id="ageError"></small>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" />
+        <small class="error" id="dobError"></small>
+
+        <label for="mobile">Mobile No</label>
+        <input type="text" id="mobile" name="mobile" placeholder="10 digits" />
+        <small class="error" id="mobileError"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" />
+        <small class="error" id="emailError"></small>
+
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="3"></textarea>
+        <small class="error" id="addressError"></small>
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
